@@ -1,0 +1,22 @@
+{
+  "specs": [
+    {
+      "demo_id": "demo_11",
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_39",
+      "start": 0,
+      "end": 41
+    },
+    {
+      "demo_id": "demo_33",
+      "start": 0,
+      "end": 54
+    }
+  ],
+  "retarget": "legacy",
+  "retrieval": null,
+  "audit_path": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/lift_Kinova3_s0_B/shared/data"
+}

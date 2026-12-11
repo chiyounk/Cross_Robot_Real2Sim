@@ -1,0 +1,33 @@
+{
+ "name": "mirage_xr2s",
+ "methods": [
+  "pretrained",
+  "b_feasible_lora",
+  "our_full"
+ ],
+ "budgets": [
+  0,
+  1,
+  2
+ ],
+ "training_seeds": [
+  0
+ ],
+ "evaluation_states": 3,
+ "adaptation_states": 2,
+ "development_rollouts": 0,
+ "updates_initial": 30,
+ "updates_per_rollout": 30,
+ "batch_size": 4,
+ "learning_rate": 0.0001,
+ "source_episodes": 3,
+ "new_source_episodes": 2,
+ "horizon": 300,
+ "success_hold_steps": 1,
+ "state_seed": 7012026,
+ "max_hours": 48,
+ "record_evaluation_videos": 2,
+ "feature_stride": 4,
+ "dataset_track": "A_only_action_supervision",
+ "checkpoint_rule": "last_after_predeclared_updates_no_evaluation_selection"
+}

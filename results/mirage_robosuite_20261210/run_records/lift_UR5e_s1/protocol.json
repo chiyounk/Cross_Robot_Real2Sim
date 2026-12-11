@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-12-07T23:46:52.964513+00:00",
+  "task": "lift",
+  "robot": "UR5e",
+  "config_sha256": "3187b7f577057613a234f8f96ce47c7e2b01ea7a90a9d3fb579cccd2e2830daf",
+  "code_sha256": {
+    "diag_start.py": "fb8d7c5d00c3704f52957258db75b8a722e6a3f36b925bf511f91a8c15502add",
+    "xb_adapter.py": "71b501e7ef120efc4e5f3df37088c9258452c21882ff746663d752935279bb81",
+    "xb_run.py": "d3a2e99ff745b5decd7ee2b93c1562a52c320f16704c74d024c5922107b2b690",
+    "xb_setup.py": "d9c7a4577fe9c02e65ecd7f08a15a3022c87a4542312fe5dbdf13a8eb54325a0",
+    "repo/__init__.py": "9ce1e1a517602175171ce8540ca6cdaf5228799ced2f7b4f5c283ad4e819ba25",
+    "repo/__main__.py": "d43055dbee17c1b028d410a6d617d6e71e7bf0f66dcdb4add368e1f305ae742b",
+    "repo/core.py": "e7cb76292585040dd94cf36fe91f82c8985692d658b5c815d914878499b88367",
+    "repo/data.py": "42fb62f2d1e640af5e19703f25e6d4b5587abb32f0544dc91bbc8cebf846ed8a",
+    "repo/environment.py": "222383ff884789654d7449ec0c67286800f806709b4f053b0d31d455ddf45fa3",
+    "repo/evaluation.py": "f2b36cee3eced7c9aee66a2b9c67a2e25a1fa07ce4701356da8c4e8632cacabf",
+    "repo/experiment.py": "d53d9e0a0b50802aedf34fa3ca60d5e7575cba9b24f18c88a842cd9b1df720df",
+    "repo/gr1.py": "c95c12676a15195e0c639584363bdc242c10e44fc6bba22be224d3a916b4fee0",
+    "repo/learning.py": "4b069e8697d7d0c1fb7ab2bfab3132dcb538eb45b8ee34d07acc37193cffff94",
+    "repo/report.py": "1ccd275e06ea82e401099b82013da42a1949a0eab3265dc32b3afa503bcc7e79",
+    "repo/retrieval.py": "718f10a89e23055e5b4fc5848574126ae4a02da2e27140f55b1e1c2ce8087526",
+    "repo/scripts/vla_pilot_processing.py": "6412e4935022538bdb7430d03cb2a48457d2045bf4e1296765a04ff51b5c1778",
+    "repo/scripts/vla_feedback_processing.py": "847fb6cce06749ca82cef71118cf18c3abf401012bc3094c6d6f4a01b876d6ca",
+    "repo/scripts/vla_feedback_rollouts.py": "21c48dce1325dd64b9a7ca9f3330de334a9347cd463b60c65f69293767c2a3c9"
+  },
+  "state_files": {
+    "adaptation.json": "fa2f0a769f5242f397c4a83451084981b18f1c365882320eca8a02fe44b6957f",
+    "adaptation.npz": "f09cd3d9a5924f2bbde3ab1baa800bb569b9f190133d5152c6bb985d56ad94a5",
+    "development.json": "1d3f38cb15b584f49e7dd6e66980d0e09967699421fb8157a9833bf1cd92e978",
+    "evaluation.json": "edb148f7879a7da29c3c8601412b23266b4d2813a3db43e570b78d35a10c4d24",
+    "evaluation.npz": "6dc901d4b0d27e006efad84b868c9e2ade6d5c042f5b7dea58dc6434c8a15f4b",
+    "manifest.json": "f7fbdf388ec854781d0245822bb317bed8ef4d92c98013e1c7cfdb306934d2b3"
+  },
+  "shared_assets": {
+    "camera_calibration.npz": "32bd31a3bffaee22c317fc74c4918e01cf7c0ff4c85958919017ffba764c4990",
+    "gripper_aperture.npz": "028a68cff818ca137ddee3853dff7da58c0f73999846ba4f033f26532bc50859"
+  },
+  "source_hdf5_sha256": "e11f940bf6e70573e371699aa0c615094b6aeeaaf3ffd60f8777a4c68573b50f",
+  "source_checkpoint": "/mnt/data-hdd/chiyounk/xbench2/train/source_lift/checkpoints/last/pretrained_model",
+  "source_weight_sha256": "04bc32ef8a7186abc64c4772f5f8bff73f0356b996aec85c70530d48f122c05c",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.6.0+cu124"
+  },
+  "common_target": "UR5e + default Robotiq85 gripper (Mirage target setting), robosuite 1.4.1 Mirage fork",
+  "initial_controller": "OSC_POSE 20 Hz, 50 predicted actions, 5 executed, 10 flow steps",
+  "selection_rule": "No final evaluation model/hyperparameter selection; fixed last checkpoint at each allowed K",
+  "eligible_source_episodes": 50,
+  "preparation_wall_seconds": 51.4712633920135,
+  "methods": {
+    "pretrained": {
+      "id": "pretrained",
+      "label": "Pretrained SmolVLA",
+      "selection": "none",
+      "retarget": "legacy",
+      "feedback": "none",
+      "train_more": false,
+      "available": true,
+      "fidelity": "ablation",
+      "unavailable_reason": ""
+    },
+    "our_full": {
+      "id": "our_full",
+      "label": "Failure-guided selection + retargeting",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "full",
+      "train_more": true,
+      "available": true,
+      "fidelity": "ablation",
+      "unavailable_reason": ""
+    },
+    "b_feasible_lora": {
+      "id": "b_feasible_lora",
+      "label": "B-feasible source + LoRA (frozen after K=0)",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "none",
+      "train_more": false,
+      "available": true,
+      "fidelity": "ablation",
+      "unavailable_reason": ""
+    },
+    "fixed_source_train": {
+      "id": "fixed_source_train",
+      "label": "Fixed-source additional LoRA",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "none",
+      "train_more": true,
+      "available": true,
+      "fidelity": "ablation",
+      "unavailable_reason": ""
+    }
+  }
+}

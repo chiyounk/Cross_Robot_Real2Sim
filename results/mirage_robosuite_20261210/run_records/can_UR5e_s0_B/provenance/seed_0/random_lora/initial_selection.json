@@ -1,0 +1,22 @@
+{
+  "specs": [
+    {
+      "demo_id": "demo_11",
+      "start": 0,
+      "end": 94
+    },
+    {
+      "demo_id": "demo_39",
+      "start": 0,
+      "end": 113
+    },
+    {
+      "demo_id": "demo_33",
+      "start": 0,
+      "end": 115
+    }
+  ],
+  "retarget": "legacy",
+  "retrieval": null,
+  "audit_path": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/can_UR5e_s0_B/shared/data"
+}

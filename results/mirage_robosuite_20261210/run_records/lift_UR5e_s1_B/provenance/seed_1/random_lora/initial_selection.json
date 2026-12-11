@@ -1,0 +1,22 @@
+{
+  "specs": [
+    {
+      "demo_id": "demo_23",
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_42",
+      "start": 0,
+      "end": 53
+    },
+    {
+      "demo_id": "demo_27",
+      "start": 0,
+      "end": 46
+    }
+  ],
+  "retarget": "legacy",
+  "retrieval": null,
+  "audit_path": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/lift_UR5e_s1_B/shared/data"
+}

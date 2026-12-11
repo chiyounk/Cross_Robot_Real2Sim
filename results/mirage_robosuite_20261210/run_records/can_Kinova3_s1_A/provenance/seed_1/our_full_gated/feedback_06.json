@@ -1,0 +1,369 @@
+{
+  "input_episode_id": "9a0b8796d2544d279e39ba0fdcbf19bd",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.13,
+    "plate_contact_fraction": 0.13,
+    "contact_rate": 0.13,
+    "mean_eef_plate_gap_m": 0.04376240622452024,
+    "mean_near_surface_gap_m": 1.4095477400811184e-05,
+    "mean_near_plate_height_m": 0.03545779345574593,
+    "mean_closest_surface_vector_m": [
+      -0.006114357330579302,
+      -0.006424103957374611,
+      -0.0045970829417239616
+    ],
+    "mean_remaining_goal_vector_xy": [
+      -0.02519855302867169,
+      0.30773413408666356
+    ],
+    "direction_alignment": 0.2542570891366302,
+    "response_gain": 0.23995914650378938,
+    "mean_goal_error_m": 0.3088282628892374,
+    "mean_plate_displacement_m": 0.4220333201267026,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        -0.08161102181768654,
+        0.9966642569681492
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.006114357330579302,
+        -0.006424103957374611,
+        -0.0045970829417239616
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.13,
+          "near_surface_gap_m": 1.4095477400811184e-05
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": 0.2542570891366302
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.23995914650378938
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      -0.02519855302867169,
+      0.30773413408666356,
+      0.006295363561903078
+    ]
+  },
+  "feedback_mode": "full",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations",
+  "rankings": [
+    {
+      "demo_id": "demo_8",
+      "score": 4.297625454619836,
+      "start": 28,
+      "end": 127
+    },
+    {
+      "demo_id": "demo_16",
+      "score": 4.2823041085048414,
+      "start": 28,
+      "end": 136
+    },
+    {
+      "demo_id": "demo_13",
+      "score": 4.192790291179369,
+      "start": 28,
+      "end": 129
+    },
+    {
+      "demo_id": "demo_23",
+      "score": 4.1905323997775685,
+      "start": 11,
+      "end": 142
+    },
+    {
+      "demo_id": "demo_38",
+      "score": 4.177899312521809,
+      "start": 21,
+      "end": 107
+    },
+    {
+      "demo_id": "demo_28",
+      "score": 4.163816962841647,
+      "start": 23,
+      "end": 141
+    },
+    {
+      "demo_id": "demo_48",
+      "score": 4.111892593557756,
+      "start": 23,
+      "end": 113
+    },
+    {
+      "demo_id": "demo_37",
+      "score": 4.080722363840092,
+      "start": 32,
+      "end": 116
+    },
+    {
+      "demo_id": "demo_39",
+      "score": 4.067730281577799,
+      "start": 18,
+      "end": 113
+    },
+    {
+      "demo_id": "demo_6",
+      "score": 4.0210549333078,
+      "start": 28,
+      "end": 115
+    },
+    {
+      "demo_id": "demo_44",
+      "score": 3.9966754518405083,
+      "start": 6,
+      "end": 121
+    },
+    {
+      "demo_id": "demo_49",
+      "score": 3.9723771778314285,
+      "start": 21,
+      "end": 106
+    },
+    {
+      "demo_id": "demo_45",
+      "score": 3.968622643063692,
+      "start": 36,
+      "end": 127
+    },
+    {
+      "demo_id": "demo_32",
+      "score": 3.9669624912173274,
+      "start": 20,
+      "end": 110
+    },
+    {
+      "demo_id": "demo_29",
+      "score": 3.9637899775758108,
+      "start": 29,
+      "end": 107
+    },
+    {
+      "demo_id": "demo_27",
+      "score": 3.9627643277282387,
+      "start": 43,
+      "end": 124
+    },
+    {
+      "demo_id": "demo_10",
+      "score": 3.9395327751512954,
+      "start": 44,
+      "end": 129
+    },
+    {
+      "demo_id": "demo_26",
+      "score": 3.9162460042332157,
+      "start": 14,
+      "end": 112
+    },
+    {
+      "demo_id": "demo_7",
+      "score": 3.8879028734541645,
+      "start": 28,
+      "end": 115
+    },
+    {
+      "demo_id": "demo_24",
+      "score": 3.8487720351622356,
+      "start": 30,
+      "end": 108
+    },
+    {
+      "demo_id": "demo_35",
+      "score": 3.8358083681150417,
+      "start": 29,
+      "end": 111
+    },
+    {
+      "demo_id": "demo_17",
+      "score": 3.835561273641457,
+      "start": 31,
+      "end": 108
+    },
+    {
+      "demo_id": "demo_47",
+      "score": 3.8318964674006284,
+      "start": 51,
+      "end": 129
+    },
+    {
+      "demo_id": "demo_14",
+      "score": 3.79567246550252,
+      "start": 32,
+      "end": 113
+    },
+    {
+      "demo_id": "demo_15",
+      "score": 3.7926918760275403,
+      "start": 22,
+      "end": 95
+    },
+    {
+      "demo_id": "demo_31",
+      "score": 3.790759786590413,
+      "start": 21,
+      "end": 96
+    },
+    {
+      "demo_id": "demo_9",
+      "score": 3.7816452956017974,
+      "start": 43,
+      "end": 120
+    },
+    {
+      "demo_id": "demo_34",
+      "score": 3.73341789799493,
+      "start": 25,
+      "end": 106
+    },
+    {
+      "demo_id": "demo_12",
+      "score": 3.7261357425673105,
+      "start": 29,
+      "end": 115
+    },
+    {
+      "demo_id": "demo_43",
+      "score": 3.7209224528757443,
+      "start": 20,
+      "end": 106
+    },
+    {
+      "demo_id": "demo_1",
+      "score": 3.6878755685459907,
+      "start": 39,
+      "end": 118
+    },
+    {
+      "demo_id": "demo_42",
+      "score": 3.674485754503211,
+      "start": 21,
+      "end": 117
+    },
+    {
+      "demo_id": "demo_0",
+      "score": 3.646331464480324,
+      "start": 34,
+      "end": 118
+    },
+    {
+      "demo_id": "demo_36",
+      "score": 3.6451977753903226,
+      "start": 25,
+      "end": 103
+    },
+    {
+      "demo_id": "demo_33",
+      "score": 3.6410520488525884,
+      "start": 36,
+      "end": 115
+    },
+    {
+      "demo_id": "demo_18",
+      "score": 3.5851785748359317,
+      "start": 22,
+      "end": 94
+    },
+    {
+      "demo_id": "demo_22",
+      "score": 3.5560603815070024,
+      "start": 32,
+      "end": 102
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 3.553940009426717,
+      "start": 23,
+      "end": 106
+    },
+    {
+      "demo_id": "demo_21",
+      "score": 3.532832900324348,
+      "start": 33,
+      "end": 100
+    },
+    {
+      "demo_id": "demo_19",
+      "score": 3.486889068501082,
+      "start": 44,
+      "end": 111
+    },
+    {
+      "demo_id": "demo_11",
+      "score": 3.4124100546944094,
+      "start": 15,
+      "end": 94
+    },
+    {
+      "demo_id": "demo_2",
+      "score": 3.3845345452074485,
+      "start": 38,
+      "end": 113
+    },
+    {
+      "demo_id": "demo_4",
+      "score": 3.332839981947084,
+      "start": 33,
+      "end": 102
+    }
+  ],
+  "chosen": [
+    {
+      "demo_id": "demo_16",
+      "score": 4.2823041085048414,
+      "start": 28,
+      "end": 136
+    },
+    {
+      "demo_id": "demo_37",
+      "score": 4.080722363840092,
+      "start": 32,
+      "end": 116
+    }
+  ],
+  "new_anchors": 93,
+  "data_audit": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/can_Kinova3_s1_A/shared/data/6b895f1aa770e595928fd8003f01745aad57d6feed771d30bc601dd1a695219d/audit.json",
+  "offsets": [
+    {
+      "demo_id": "demo_16",
+      "offset_m": [
+        -0.006114357330579302,
+        -0.006424103957374611,
+        -0.0045970829417239616
+      ]
+    },
+    {
+      "demo_id": "demo_37",
+      "offset_m": [
+        0.0,
+        0.0,
+        -0.01
+      ]
+    }
+  ]
+}

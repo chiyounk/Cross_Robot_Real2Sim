@@ -1,0 +1,237 @@
+{
+  "input_episode_id": "6393f41382ba44ca8c96762c195766b4",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 0,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.1836734693877551,
+    "plate_contact_fraction": 0.1836734693877551,
+    "contact_rate": 0.1836734693877551,
+    "mean_eef_plate_gap_m": 0.0058070995565605125,
+    "mean_near_surface_gap_m": -0.0007982199569158833,
+    "mean_near_plate_height_m": -0.000908108089748505,
+    "mean_closest_surface_vector_m": [
+      5.304999738189981e-05,
+      0.0006867445043733898,
+      -7.053592219345243e-06
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.018175068577421113,
+      -0.007169070895799084
+    ],
+    "direction_alignment": -0.3974252170823922,
+    "response_gain": 0.38428997100418827,
+    "mean_goal_error_m": 0.020414030323675048,
+    "mean_plate_displacement_m": 0.023986588985533002,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.9302478055997268,
+        -0.36693190127991476
+      ],
+      "measured_contact_gap_vector_m": [
+        5.304999738189981e-05,
+        0.0006867445043733898,
+        -7.053592219345243e-06
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.1836734693877551,
+          "near_surface_gap_m": -0.0007982199569158833
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.3974252170823922
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.38428997100418827
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.018175068577421113,
+      -0.007169070895799084,
+      0.005916412659117909
+    ]
+  },
+  "feedback_mode": "selection",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations",
+  "rankings": [
+    {
+      "demo_id": "demo_17",
+      "score": 0.5133158059558401,
+      "start": 0,
+      "end": 45
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 0.44349612540616873,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_31",
+      "score": 0.4285045152084804,
+      "start": 0,
+      "end": 42
+    },
+    {
+      "demo_id": "demo_12",
+      "score": 0.3704986061765366,
+      "start": 0,
+      "end": 53
+    },
+    {
+      "demo_id": "demo_24",
+      "score": 0.36795573944134546,
+      "start": 0,
+      "end": 52
+    },
+    {
+      "demo_id": "demo_39",
+      "score": 0.3481588805520251,
+      "start": 0,
+      "end": 41
+    },
+    {
+      "demo_id": "demo_34",
+      "score": 0.34217653327624037,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_25",
+      "score": 0.33842746474707214,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_18",
+      "score": 0.31717727739999885,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_26",
+      "score": 0.30220421333782277,
+      "start": 0,
+      "end": 43
+    },
+    {
+      "demo_id": "demo_23",
+      "score": 0.2938229762157215,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_9",
+      "score": 0.26738434810210493,
+      "start": 0,
+      "end": 51
+    },
+    {
+      "demo_id": "demo_22",
+      "score": 0.249839054258288,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_8",
+      "score": 0.2415306114659455,
+      "start": 0,
+      "end": 44
+    },
+    {
+      "demo_id": "demo_40",
+      "score": 0.1920041406211281,
+      "start": 0,
+      "end": 40
+    },
+    {
+      "demo_id": "demo_33",
+      "score": 0.1656751981914219,
+      "start": 0,
+      "end": 54
+    },
+    {
+      "demo_id": "demo_28",
+      "score": 0.16053450619338072,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_29",
+      "score": 0.12874954269775302,
+      "start": 0,
+      "end": 41
+    },
+    {
+      "demo_id": "demo_27",
+      "score": 0.06808942664851465,
+      "start": 0,
+      "end": 46
+    },
+    {
+      "demo_id": "demo_38",
+      "score": 0.02547864577385435,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_30",
+      "score": -0.033562934102718,
+      "start": 0,
+      "end": 46
+    }
+  ],
+  "chosen": [
+    {
+      "demo_id": "demo_17",
+      "score": 0.5133158059558401,
+      "start": 0,
+      "end": 45
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 0.44349612540616873,
+      "start": 0,
+      "end": 47
+    }
+  ],
+  "new_anchors": 47,
+  "data_audit": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/lift_UR5e_s0_A/shared/data/85e0f88c67be5d27519077b3716eed2314e8638fbfe4af133757c1257077c0fa/audit.json",
+  "offsets": [
+    {
+      "demo_id": "demo_17",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "demo_id": "demo_46",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

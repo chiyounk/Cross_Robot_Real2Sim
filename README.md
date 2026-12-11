@@ -6,6 +6,7 @@
 2. [Comparison with existing approaches and measured baselines](docs/02-comparison-with-existing-methods.md)
 3. [Unified evaluation cases and reproduction commands](docs/03-unified-evaluation.md)
 4. [Dataset specification for selection and generation](docs/04-dataset-specification.md)
+5. [External evaluation: GR1 full profile and the Mirage robosuite benchmark](docs/05-external-evaluation.md)
 
 The fixed-GR1 benchmark runs the proposed feedback method and the implemented baselines on shared LIBERO-Goal plate-pushing starts. The published smoke run verifies execution of all ten methods. [Benchmark protocol](benchmark/README.md) · [Published smoke run](results/benchmark_smoke_20261119T191355Z_1340243/README.md) · [Execution record](benchmark/EXPERIMENTS.md)
 

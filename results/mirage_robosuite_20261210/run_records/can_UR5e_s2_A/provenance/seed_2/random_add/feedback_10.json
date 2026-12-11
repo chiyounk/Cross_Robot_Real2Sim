@@ -1,0 +1,317 @@
+{
+  "input_episode_id": "1301a820a2c4401c9cdd6c5c20bc312b",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.066,
+    "plate_contact_fraction": 0.066,
+    "contact_rate": 0.066,
+    "mean_eef_plate_gap_m": 0.12826749167384802,
+    "mean_near_surface_gap_m": 0.04751364747542666,
+    "mean_near_plate_height_m": 0.075276262263647,
+    "mean_closest_surface_vector_m": [
+      -0.010915926907816929,
+      -0.015179443369623598,
+      -0.037566747288629423
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.20916239052873292,
+      0.7217479393957347
+    ],
+    "direction_alignment": -0.05997381388107905,
+    "response_gain": 0.13927502541678918,
+    "mean_goal_error_m": 0.7514709617026442,
+    "mean_plate_displacement_m": 0.04983623876430154,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.2783470521657742,
+        0.9604805664617186
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.010915926907816929,
+        -0.015179443369623598,
+        -0.037566747288629423
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.066,
+          "near_surface_gap_m": 0.04751364747542666
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.05997381388107905
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.13927502541678918
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.20916239052873292,
+      0.7217479393957347,
+      0.006293858007105468
+    ],
+    "xb_variant": "random_add: unused sources in seeded random order"
+  },
+  "feedback_mode": "selection",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations",
+  "rankings": [
+    {
+      "demo_id": "demo_4",
+      "score": 3.438167666821082,
+      "start": 33,
+      "end": 102,
+      "random_rank": 0
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 3.493610126997784,
+      "start": 23,
+      "end": 106,
+      "random_rank": 1
+    },
+    {
+      "demo_id": "demo_38",
+      "score": 4.2094337213699475,
+      "start": 21,
+      "end": 107,
+      "random_rank": 2
+    },
+    {
+      "demo_id": "demo_26",
+      "score": 3.9736947752348932,
+      "start": 14,
+      "end": 112,
+      "random_rank": 3
+    },
+    {
+      "demo_id": "demo_7",
+      "score": 3.877842679295916,
+      "start": 28,
+      "end": 115,
+      "random_rank": 4
+    },
+    {
+      "demo_id": "demo_8",
+      "score": 4.3632236800128466,
+      "start": 28,
+      "end": 127,
+      "random_rank": 5
+    },
+    {
+      "demo_id": "demo_41",
+      "score": 4.206771802338328,
+      "start": 44,
+      "end": 136,
+      "random_rank": 6
+    },
+    {
+      "demo_id": "demo_36",
+      "score": 3.711317990769316,
+      "start": 25,
+      "end": 103,
+      "random_rank": 7
+    },
+    {
+      "demo_id": "demo_47",
+      "score": 3.723961760294729,
+      "start": 51,
+      "end": 129,
+      "random_rank": 8
+    },
+    {
+      "demo_id": "demo_25",
+      "score": 4.2049421352940275,
+      "start": 42,
+      "end": 131,
+      "random_rank": 9
+    },
+    {
+      "demo_id": "demo_43",
+      "score": 3.8222307509273694,
+      "start": 20,
+      "end": 106,
+      "random_rank": 10
+    },
+    {
+      "demo_id": "demo_6",
+      "score": 4.153835835719025,
+      "start": 28,
+      "end": 115,
+      "random_rank": 11
+    },
+    {
+      "demo_id": "demo_23",
+      "score": 4.2763259403385625,
+      "start": 11,
+      "end": 142,
+      "random_rank": 12
+    },
+    {
+      "demo_id": "demo_0",
+      "score": 3.6872001512763153,
+      "start": 34,
+      "end": 118,
+      "random_rank": 13
+    },
+    {
+      "demo_id": "demo_21",
+      "score": 3.6181296098935194,
+      "start": 33,
+      "end": 100,
+      "random_rank": 14
+    },
+    {
+      "demo_id": "demo_1",
+      "score": 3.7216712611759215,
+      "start": 39,
+      "end": 118,
+      "random_rank": 15
+    },
+    {
+      "demo_id": "demo_10",
+      "score": 3.9566278972239286,
+      "start": 44,
+      "end": 129,
+      "random_rank": 16
+    },
+    {
+      "demo_id": "demo_31",
+      "score": 3.8814967061763355,
+      "start": 21,
+      "end": 96,
+      "random_rank": 17
+    },
+    {
+      "demo_id": "demo_40",
+      "score": 4.328373286352774,
+      "start": 28,
+      "end": 117,
+      "random_rank": 18
+    },
+    {
+      "demo_id": "demo_32",
+      "score": 4.016693381486803,
+      "start": 20,
+      "end": 110,
+      "random_rank": 19
+    },
+    {
+      "demo_id": "demo_49",
+      "score": 4.0649051945427965,
+      "start": 21,
+      "end": 106,
+      "random_rank": 20
+    },
+    {
+      "demo_id": "demo_12",
+      "score": 3.6035767449912157,
+      "start": 29,
+      "end": 115,
+      "random_rank": 21
+    },
+    {
+      "demo_id": "demo_48",
+      "score": 4.2068728799453785,
+      "start": 23,
+      "end": 113,
+      "random_rank": 22
+    },
+    {
+      "demo_id": "demo_2",
+      "score": 3.3474536448097503,
+      "start": 38,
+      "end": 113,
+      "random_rank": 23
+    },
+    {
+      "demo_id": "demo_18",
+      "score": 3.7180065160240297,
+      "start": 22,
+      "end": 94,
+      "random_rank": 24
+    },
+    {
+      "demo_id": "demo_44",
+      "score": 4.113087671776103,
+      "start": 6,
+      "end": 121,
+      "random_rank": 25
+    },
+    {
+      "demo_id": "demo_30",
+      "score": 4.330800775154247,
+      "start": 35,
+      "end": 127,
+      "random_rank": 26
+    },
+    {
+      "demo_id": "demo_24",
+      "score": 3.8903966710121294,
+      "start": 30,
+      "end": 108,
+      "random_rank": 27
+    },
+    {
+      "demo_id": "demo_33",
+      "score": 3.7272466346506525,
+      "start": 36,
+      "end": 115,
+      "random_rank": 28
+    }
+  ],
+  "chosen": [
+    {
+      "demo_id": "demo_4",
+      "score": 3.438167666821082,
+      "start": 33,
+      "end": 102,
+      "random_rank": 0
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 3.493610126997784,
+      "start": 23,
+      "end": 106,
+      "random_rank": 1
+    }
+  ],
+  "new_anchors": 75,
+  "data_audit": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/can_UR5e_s2_A/shared/data/290766c553cb4564333f5e98a9493b2aa063cf02f1626b8104e4e54496baa999/audit.json",
+  "offsets": [
+    {
+      "demo_id": "demo_4",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "demo_id": "demo_46",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

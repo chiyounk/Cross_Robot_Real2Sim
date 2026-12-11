@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-12-09T10:36:48.755666+00:00",
+  "task": "lift",
+  "robot": "Kinova3",
+  "config_sha256": "08c801366a3a31f6765bd880e0a97cbb909fab703b52b00e11c2356428d26048",
+  "code_sha256": {
+    "diag_start.py": "fb8d7c5d00c3704f52957258db75b8a722e6a3f36b925bf511f91a8c15502add",
+    "xb_adapter.py": "fc97a4ebfd31e5ea6ed6b64124a194b64e2f3346518145dc798ea6ce3c983141",
+    "xb_run.py": "d3a2e99ff745b5decd7ee2b93c1562a52c320f16704c74d024c5922107b2b690",
+    "xb_setup.py": "d9c7a4577fe9c02e65ecd7f08a15a3022c87a4542312fe5dbdf13a8eb54325a0",
+    "repo/__init__.py": "9ce1e1a517602175171ce8540ca6cdaf5228799ced2f7b4f5c283ad4e819ba25",
+    "repo/__main__.py": "d43055dbee17c1b028d410a6d617d6e71e7bf0f66dcdb4add368e1f305ae742b",
+    "repo/core.py": "e7cb76292585040dd94cf36fe91f82c8985692d658b5c815d914878499b88367",
+    "repo/data.py": "42fb62f2d1e640af5e19703f25e6d4b5587abb32f0544dc91bbc8cebf846ed8a",
+    "repo/environment.py": "222383ff884789654d7449ec0c67286800f806709b4f053b0d31d455ddf45fa3",
+    "repo/evaluation.py": "f2b36cee3eced7c9aee66a2b9c67a2e25a1fa07ce4701356da8c4e8632cacabf",
+    "repo/experiment.py": "d53d9e0a0b50802aedf34fa3ca60d5e7575cba9b24f18c88a842cd9b1df720df",
+    "repo/gr1.py": "c95c12676a15195e0c639584363bdc242c10e44fc6bba22be224d3a916b4fee0",
+    "repo/learning.py": "4b069e8697d7d0c1fb7ab2bfab3132dcb538eb45b8ee34d07acc37193cffff94",
+    "repo/report.py": "1ccd275e06ea82e401099b82013da42a1949a0eab3265dc32b3afa503bcc7e79",
+    "repo/retrieval.py": "718f10a89e23055e5b4fc5848574126ae4a02da2e27140f55b1e1c2ce8087526",
+    "repo/scripts/vla_pilot_processing.py": "6412e4935022538bdb7430d03cb2a48457d2045bf4e1296765a04ff51b5c1778",
+    "repo/scripts/vla_feedback_processing.py": "847fb6cce06749ca82cef71118cf18c3abf401012bc3094c6d6f4a01b876d6ca",
+    "repo/scripts/vla_feedback_rollouts.py": "21c48dce1325dd64b9a7ca9f3330de334a9347cd463b60c65f69293767c2a3c9"
+  },
+  "state_files": {
+    "adaptation.json": "f607ef6b069dab20c562e4de93d96b4a0bb814c065f691bcec02afcb025d3e77",
+    "adaptation.npz": "685653daae7a1d46d63da3949b50e5a93c58a33d8956667a23d0579297318101",
+    "development.json": "1d3f38cb15b584f49e7dd6e66980d0e09967699421fb8157a9833bf1cd92e978",
+    "evaluation.json": "57c0358804c8d58654780696f032a83b6b732633cf48b976bfce5c9687467a7c",
+    "evaluation.npz": "e2ab5067eb21ad92acd60823b9c79d1ea1903ef9546e72db31d00a1aa0bbc4e1",
+    "manifest.json": "80b8510d5855be221fe68b2cce5cbc43840200654a0b31b6577e24b29da812fe"
+  },
+  "shared_assets": {
+    "camera_calibration.npz": "2edf39825c48e6168e8bf93c7387535976678ca9fc8e0cf3af2aedf44a3dcf31",
+    "gripper_aperture.npz": "9b771a8520f65938699976dedd445eebc3d2225103694c2aa3f08306aeab14ff"
+  },
+  "source_hdf5_sha256": "e11f940bf6e70573e371699aa0c615094b6aeeaaf3ffd60f8777a4c68573b50f",
+  "source_checkpoint": "/mnt/data-hdd/chiyounk/xbench2/train/source_lift/checkpoints/last/pretrained_model",
+  "source_weight_sha256": "04bc32ef8a7186abc64c4772f5f8bff73f0356b996aec85c70530d48f122c05c",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.6.0+cu124"
+  },
+  "common_target": "Kinova3 + default Robotiq85 gripper (Mirage target setting), robosuite 1.4.1 Mirage fork",
+  "initial_controller": "OSC_POSE 20 Hz, 50 predicted actions, 5 executed, 10 flow steps",
+  "selection_rule": "No final evaluation model/hyperparameter selection; fixed last checkpoint at each allowed K",
+  "eligible_source_episodes": 50,
+  "preparation_wall_seconds": 34.41830416594166,
+  "methods": {
+    "selection_only": {
+      "id": "selection_only",
+      "label": "Failure-guided selection only",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "selection",
+      "train_more": true,
+      "available": true,
+      "fidelity": "ablation",
+      "unavailable_reason": ""
+    },
+    "random_add": {
+      "id": "random_add",
+      "label": "xbench control: random unused source + LoRA (legacy labels)",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "selection",
+      "train_more": true,
+      "available": true,
+      "fidelity": "xbench_control",
+      "unavailable_reason": ""
+    },
+    "our_full_gated": {
+      "id": "our_full_gated",
+      "label": "xbench variant: our_full without feedback after a successful rollout",
+      "selection": "feasible",
+      "retarget": "legacy",
+      "feedback": "full",
+      "train_more": true,
+      "available": true,
+      "fidelity": "xbench_variant",
+      "unavailable_reason": ""
+    }
+  }
+}

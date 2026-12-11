@@ -1,0 +1,75 @@
+{
+  "input_episode_id": "fac2ea67b94240bd886d790a06c78600",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.08,
+    "plate_contact_fraction": 0.08,
+    "contact_rate": 0.08,
+    "mean_eef_plate_gap_m": 0.04386871976707834,
+    "mean_near_surface_gap_m": -0.002549519657693128,
+    "mean_near_plate_height_m": -0.006238356843018531,
+    "mean_closest_surface_vector_m": [
+      -0.0018860032533516958,
+      0.0019401786677232845,
+      0.0013199455287424499
+    ],
+    "mean_remaining_goal_vector_xy": [
+      -0.005135271868158847,
+      0.012351322771343789
+    ],
+    "direction_alignment": -0.4028097570275702,
+    "response_gain": 0.11988256469848944,
+    "mean_goal_error_m": 0.03256650625847495,
+    "mean_plate_displacement_m": 0.016830997207361975,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        -0.38390739861970397,
+        0.9233715986995982
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.0018860032533516958,
+        0.0019401786677232845,
+        0.0013199455287424499
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.08,
+          "near_surface_gap_m": -0.002549519657693128
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.4028097570275702
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.11988256469848944
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      -0.005135271868158847,
+      0.012351322771343789,
+      0.029692610840434175
+    ]
+  },
+  "feedback_mode": "none",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations"
+}

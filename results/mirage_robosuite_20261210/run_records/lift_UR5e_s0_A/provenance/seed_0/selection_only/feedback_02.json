@@ -1,0 +1,381 @@
+{
+  "input_episode_id": "b40b402952c94b02b7151ad2a2c1caf6",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 0,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.07086614173228346,
+    "plate_contact_fraction": 0.07086614173228346,
+    "contact_rate": 0.07086614173228346,
+    "mean_eef_plate_gap_m": 0.03257930033712857,
+    "mean_near_surface_gap_m": 0.0031272501336603504,
+    "mean_near_plate_height_m": 0.0010786809499123827,
+    "mean_closest_surface_vector_m": [
+      -0.0018471191449662449,
+      -0.001372852659589176,
+      -0.0002931849207624992
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.01942958521890987,
+      0.008079008002507052
+    ],
+    "direction_alignment": -0.3465710294023247,
+    "response_gain": 0.4519579583603314,
+    "mean_goal_error_m": 0.021944682345179968,
+    "mean_plate_displacement_m": 0.02443996671923896,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.9233576406970105,
+        0.38394096859602056
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.0018471191449662449,
+        -0.001372852659589176,
+        -0.0002931849207624992
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.07086614173228346,
+          "near_surface_gap_m": 0.0031272501336603504
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.3465710294023247
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.4519579583603314
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.01942958521890987,
+      0.008079008002507052,
+      0.0062281563200837775
+    ]
+  },
+  "feedback_mode": "selection",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations",
+  "rankings": [
+    {
+      "demo_id": "demo_16",
+      "score": 1.2073486925240375,
+      "start": 0,
+      "end": 50
+    },
+    {
+      "demo_id": "demo_35",
+      "score": 1.054195424638482,
+      "start": 0,
+      "end": 58
+    },
+    {
+      "demo_id": "demo_2",
+      "score": 1.0150642860862602,
+      "start": 0,
+      "end": 57
+    },
+    {
+      "demo_id": "demo_48",
+      "score": 1.0093915173051655,
+      "start": 0,
+      "end": 53
+    },
+    {
+      "demo_id": "demo_41",
+      "score": 0.9840609469456091,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_4",
+      "score": 0.9499206289398815,
+      "start": 0,
+      "end": 51
+    },
+    {
+      "demo_id": "demo_36",
+      "score": 0.9253236694817174,
+      "start": 0,
+      "end": 45
+    },
+    {
+      "demo_id": "demo_15",
+      "score": 0.8935734185727172,
+      "start": 0,
+      "end": 50
+    },
+    {
+      "demo_id": "demo_3",
+      "score": 0.830221259882675,
+      "start": 0,
+      "end": 55
+    },
+    {
+      "demo_id": "demo_49",
+      "score": 0.8298139228626891,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_21",
+      "score": 0.8266064368710229,
+      "start": 0,
+      "end": 57
+    },
+    {
+      "demo_id": "demo_47",
+      "score": 0.7676308782729785,
+      "start": 0,
+      "end": 40
+    },
+    {
+      "demo_id": "demo_20",
+      "score": 0.7201333572756877,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_1",
+      "score": 0.7182473001006784,
+      "start": 0,
+      "end": 58
+    },
+    {
+      "demo_id": "demo_44",
+      "score": 0.7054550912491038,
+      "start": 0,
+      "end": 46
+    },
+    {
+      "demo_id": "demo_13",
+      "score": 0.6926106710241532,
+      "start": 0,
+      "end": 59
+    },
+    {
+      "demo_id": "demo_45",
+      "score": 0.6816603452626073,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_0",
+      "score": 0.639390423431719,
+      "start": 0,
+      "end": 59
+    },
+    {
+      "demo_id": "demo_31",
+      "score": 0.6331057522441679,
+      "start": 0,
+      "end": 42
+    },
+    {
+      "demo_id": "demo_34",
+      "score": 0.6312590765758306,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_25",
+      "score": 0.6225353000927057,
+      "start": 0,
+      "end": 48
+    },
+    {
+      "demo_id": "demo_10",
+      "score": 0.6153291091526701,
+      "start": 0,
+      "end": 54
+    },
+    {
+      "demo_id": "demo_32",
+      "score": 0.5855534111137692,
+      "start": 0,
+      "end": 59
+    },
+    {
+      "demo_id": "demo_6",
+      "score": 0.5766709455277131,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_46",
+      "score": 0.5745242361941678,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_11",
+      "score": 0.5672532520938554,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_8",
+      "score": 0.562310314884458,
+      "start": 0,
+      "end": 44
+    },
+    {
+      "demo_id": "demo_24",
+      "score": 0.5463290392058897,
+      "start": 0,
+      "end": 52
+    },
+    {
+      "demo_id": "demo_39",
+      "score": 0.5404628921538114,
+      "start": 0,
+      "end": 41
+    },
+    {
+      "demo_id": "demo_42",
+      "score": 0.5176393156318043,
+      "start": 0,
+      "end": 53
+    },
+    {
+      "demo_id": "demo_7",
+      "score": 0.5009284501897898,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_33",
+      "score": 0.4970391429311262,
+      "start": 0,
+      "end": 54
+    },
+    {
+      "demo_id": "demo_18",
+      "score": 0.4759002580864921,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_9",
+      "score": 0.47523575462448925,
+      "start": 0,
+      "end": 51
+    },
+    {
+      "demo_id": "demo_23",
+      "score": 0.4631669472283669,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_17",
+      "score": 0.420015216323304,
+      "start": 0,
+      "end": 45
+    },
+    {
+      "demo_id": "demo_40",
+      "score": 0.41921610398471537,
+      "start": 0,
+      "end": 40
+    },
+    {
+      "demo_id": "demo_22",
+      "score": 0.39571616806429205,
+      "start": 0,
+      "end": 47
+    },
+    {
+      "demo_id": "demo_38",
+      "score": 0.39259228208238633,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_12",
+      "score": 0.38174015617662804,
+      "start": 0,
+      "end": 53
+    },
+    {
+      "demo_id": "demo_27",
+      "score": 0.34425208861493045,
+      "start": 0,
+      "end": 46
+    },
+    {
+      "demo_id": "demo_28",
+      "score": 0.331219259519902,
+      "start": 0,
+      "end": 49
+    },
+    {
+      "demo_id": "demo_26",
+      "score": 0.32417266354333185,
+      "start": 0,
+      "end": 43
+    },
+    {
+      "demo_id": "demo_29",
+      "score": 0.27240464551572674,
+      "start": 0,
+      "end": 41
+    },
+    {
+      "demo_id": "demo_30",
+      "score": 0.20772670373511698,
+      "start": 0,
+      "end": 46
+    }
+  ],
+  "chosen": [
+    {
+      "demo_id": "demo_16",
+      "score": 1.2073486925240375,
+      "start": 0,
+      "end": 50
+    },
+    {
+      "demo_id": "demo_35",
+      "score": 1.054195424638482,
+      "start": 0,
+      "end": 58
+    }
+  ],
+  "new_anchors": 54,
+  "data_audit": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/lift_UR5e_s0_A/shared/data/14eef26c716228fe4666ff9f67eb56550a820030d03de5499641704b9591394d/audit.json",
+  "offsets": [
+    {
+      "demo_id": "demo_16",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "demo_id": "demo_35",
+      "offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

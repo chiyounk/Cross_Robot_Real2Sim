@@ -1,0 +1,7 @@
+{
+  "checkpoints": 12,
+  "adaptation_rollouts": 48,
+  "development_rollouts": 0,
+  "evaluation_rollouts": 0,
+  "evaluation_used_for_selection": false
+}

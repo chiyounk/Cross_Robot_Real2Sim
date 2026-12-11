@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "adaptation": 16,
+    "evaluation": 50,
+    "development": 0
+  },
+  "files": {
+    "adaptation.json": "aa090f0497124e16806bb547bc24973160c5d58ddc902a1b87b258484b706efe",
+    "adaptation.npz": "5b0d49f0f5a8045dfe54bffedc97bc69935b454d79e94d7d707a4b80a527a4c2",
+    "development.json": "1d3f38cb15b584f49e7dd6e66980d0e09967699421fb8157a9833bf1cd92e978",
+    "evaluation.json": "b9adddb7467a1772346a91f8f5fa02b2967a79b457f3e5ea6e85d60a074f49f0",
+    "evaluation.npz": "e548f1023d38c04ff0e4da41d2a553d97e7dcb7c94ce5be392174faa71331631"
+  }
+}

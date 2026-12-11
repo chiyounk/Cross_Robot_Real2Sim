@@ -1,0 +1,5 @@
+robomimic/robomimic/utils/file_utils.py: torch.load map_location cuda:4 -> cuda:0, weights_only=False (torch 2.6 default changed)
+mirage/mirage/benchmark/robosuite/evaluate_policy_demo_source_robot_server.py: naive-mode debug image dump guarded by ndim==4 (crashed for single-frame policies); policy input unchanged
+
+3. robomimic/robomimic/utils/file_utils.py env_from_checkpoint: camera_heights/widths hardcoded 84 -> int(os.environ.get('XB_CAM','84')).
+   Default unchanged (84); XB_CAM=256 is used only for SmolVLA source policies (2026-12-07).

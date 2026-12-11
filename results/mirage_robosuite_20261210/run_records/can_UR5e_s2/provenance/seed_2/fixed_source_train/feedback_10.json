@@ -1,0 +1,75 @@
+{
+  "input_episode_id": "378036065d674c0195c964e935940e77",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.166,
+    "plate_contact_fraction": 0.166,
+    "contact_rate": 0.166,
+    "mean_eef_plate_gap_m": 0.09391404859386404,
+    "mean_near_surface_gap_m": 0.004221994895746961,
+    "mean_near_plate_height_m": 0.04352279597091506,
+    "mean_closest_surface_vector_m": [
+      -0.0018122598887922328,
+      0.0017119033179636266,
+      -0.002710085041057975
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.19166117155968102,
+      0.7304583626027001
+    ],
+    "direction_alignment": -0.03429963647547765,
+    "response_gain": 0.08847749391333624,
+    "mean_goal_error_m": 0.7552104339014297,
+    "mean_plate_displacement_m": 0.05152920285376486,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.25379388213512055,
+        0.9672583240224839
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.0018122598887922328,
+        0.0017119033179636266,
+        -0.002710085041057975
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.166,
+          "near_surface_gap_m": 0.004221994895746961
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.03429963647547765
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.08847749391333624
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.19166117155968102,
+      0.7304583626027001,
+      0.006274973604612599
+    ]
+  },
+  "feedback_mode": "none",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations"
+}

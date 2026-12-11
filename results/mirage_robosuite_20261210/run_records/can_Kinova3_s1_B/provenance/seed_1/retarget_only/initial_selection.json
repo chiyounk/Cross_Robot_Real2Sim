@@ -1,0 +1,22 @@
+{
+  "specs": [
+    {
+      "demo_id": "demo_20",
+      "start": 0,
+      "end": 92
+    },
+    {
+      "demo_id": "demo_25",
+      "start": 0,
+      "end": 131
+    },
+    {
+      "demo_id": "demo_49",
+      "start": 0,
+      "end": 106
+    }
+  ],
+  "retarget": "legacy",
+  "retrieval": null,
+  "audit_path": "/mnt/data-hdd/chiyounk/xbench2/xr2s_abl/can_Kinova3_s1_B/shared/data"
+}

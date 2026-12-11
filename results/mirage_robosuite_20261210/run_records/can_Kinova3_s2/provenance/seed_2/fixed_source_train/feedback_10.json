@@ -1,0 +1,75 @@
+{
+  "input_episode_id": "952edf694b9445d1a4e0fe7bd0518ffb",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "insufficient_plate_contact",
+    "contact_fraction": 0.0,
+    "plate_contact_fraction": 0.0,
+    "contact_rate": 0.0,
+    "mean_eef_plate_gap_m": 0.14466827127996787,
+    "mean_near_surface_gap_m": 0.08721840262232623,
+    "mean_near_plate_height_m": 0.08002996139372302,
+    "mean_closest_surface_vector_m": [
+      -0.050347972067575325,
+      0.003907221912821463,
+      -0.05508480895295971
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.21450267675338816,
+      0.5906856849054878
+    ],
+    "direction_alignment": 0.07074437604920276,
+    "response_gain": null,
+    "mean_goal_error_m": 0.6285078711601664,
+    "mean_plate_displacement_m": 6.82931338454128e-05,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.3413324789613597,
+        0.9399426252735286
+      ],
+      "measured_contact_gap_vector_m": [
+        -0.050347972067575325,
+        0.003907221912821463,
+        -0.05508480895295971
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.0,
+          "near_surface_gap_m": 0.08721840262232623
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": 0.07074437604920276
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": null
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.21450267675338816,
+      0.5906856849054878,
+      -0.01005820180999506
+    ]
+  },
+  "feedback_mode": "none",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations"
+}

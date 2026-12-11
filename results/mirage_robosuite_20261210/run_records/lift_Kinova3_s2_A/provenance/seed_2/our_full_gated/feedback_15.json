@@ -1,0 +1,79 @@
+{
+  "input_episode_id": "17c27644e4fd47cf8467722fa8b132a0",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 0,
+    "dominant_hypothesis": "push_direction_misaligned",
+    "contact_fraction": 0.15492957746478872,
+    "plate_contact_fraction": 0.15492957746478872,
+    "contact_rate": 0.15492957746478872,
+    "mean_eef_plate_gap_m": 0.03103982974210767,
+    "mean_near_surface_gap_m": -0.039225098585074065,
+    "mean_near_plate_height_m": 0.013954952256688333,
+    "mean_closest_surface_vector_m": [
+      0.017399654498927514,
+      -0.019745295735230005,
+      0.018813793759625348
+    ],
+    "mean_remaining_goal_vector_xy": [
+      0.001012239391733498,
+      -0.022515835860399284
+    ],
+    "direction_alignment": -0.3946077061760427,
+    "response_gain": 0.2616830003675028,
+    "mean_goal_error_m": 0.022833002548798775,
+    "mean_plate_displacement_m": 0.027815983079972937,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        0.04491141352830261,
+        -0.9989909734001052
+      ],
+      "measured_contact_gap_vector_m": [
+        0.017399654498927514,
+        -0.019745295735230005,
+        0.018813793759625348
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.15492957746478872,
+          "near_surface_gap_m": -0.039225098585074065
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.3946077061760427
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": 0.2616830003675028
+        },
+        "causally_verified": false
+      }
+    ],
+    "mean_remaining_goal_vector_xyz": [
+      0.001012239391733498,
+      -0.022515835860399284,
+      0.003654929864557177
+    ],
+    "xb_variant": "gated: successful adaptation rollout, no new source data"
+  },
+  "feedback_mode": "full",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations",
+  "rankings": [],
+  "chosen": [],
+  "no_new_data_reason": "No unused source passed static feasibility / common minimum20 anchors, or no valid retrieval. Constraints retained; matched additional training uses existing data."
+}
