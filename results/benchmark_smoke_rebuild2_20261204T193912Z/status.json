@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "supervisor_pid": 1816981,
+  "deadline_utc": "2026-12-04T20:39:12.386250+00:00",
+  "started_at": "2026-12-04T19:39:12.386369+00:00",
+  "worker_pid": 1816982,
+  "exit_code": 0,
+  "finished_at": "2026-12-04T19:48:12.932107+00:00"
+}

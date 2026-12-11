@@ -21,3 +21,13 @@ At the time this record was created, this run was in progress. Only completed me
 [Launch/accounting snapshot](PILOT_LAUNCH.json) records the time and actual episode starts observed while preparing this commit. It is not a completed performance report. The run continues under its detached supervisor; its measured export will be written to `results/benchmark_pilot_20261120T041649Z_1451454/` on completion or timeout. Concurrent unrelated GPU work was present at launch, so timings are contended rather than isolated GPU measurements.
 
 The timestamp in the run ID is UTC (the launch occurred on November19 in America/New_York).
+
+## Full GR1 profile (external run, 2026-12-04)
+
+`benchmark_full_gr1_20261204T194830Z` ran `configs/benchmark/full.json` unchanged (10 methods, K=0/1/2/4/8/16, training seed 0, 50 evaluation states). The code hash matches the published smoke run. It ran on a separate RTX 4090 host, finished in 8 h, and used 128 counted adaptation rollouts and 2,000 evaluation episodes, with none started but unfinished.
+
+Before the full run, the smoke profile was re-run on the same host as `benchmark_smoke_rebuild2_20261204T193912Z`. Every outcome column of its `metrics.csv` matches the published smoke export on 20 of 20 rows, including the checkpoint digests; only CUDA timings differ.
+
+All 60 full-profile checkpoints score 0/50. Only `demo_5` passes the GR1 feasibility filter, so `selection_only` adds no data and equals `fixed_source_train`. The lower final plate errors of `our_full` (22.81 cm at K=2) and `retarget_only` (24.18 cm at K=8) come from leaving the plate near its start: near-zero contact reaches 40/50 (`our_full`) and 46/50 (`retarget_only`) at K=16. They do not come from pushing it toward the goal. The run is an execution and accounting check at full scale, not evidence for or against the method.
+
+[Measured export](../results/benchmark_full_gr1_20261204T194830Z/README.md) · [Descriptive analysis](../results/benchmark_full_gr1_20261204T194830Z/ANALYSIS.md) · [Smoke parity run](../results/benchmark_smoke_rebuild2_20261204T193912Z/README.md) · [Summary with the Mirage evaluation](../docs/05-external-evaluation.md)

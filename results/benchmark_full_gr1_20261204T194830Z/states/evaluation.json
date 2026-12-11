@@ -1,0 +1,1160 @@
+{
+  "role": "evaluation",
+  "count": 50,
+  "states": [
+    {
+      "id": "evaluation_0000",
+      "role": "evaluation",
+      "simulator_seed": 6292026,
+      "index": 0,
+      "signature": "cae289b764889ba8b03e3b3db9c6abe25dad869b43235d2bb31776431c37da97",
+      "plate_xy": [
+        0.03700257428522614,
+        -0.010730395802797076
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0001",
+      "role": "evaluation",
+      "simulator_seed": 6292027,
+      "index": 1,
+      "signature": "ad75fbd03ab7de6f7958cf43f4dc67655c6708a39a71faa29401ae1e1d270339",
+      "plate_xy": [
+        0.03777001891302982,
+        -0.010151706985160536
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0002",
+      "role": "evaluation",
+      "simulator_seed": 6292028,
+      "index": 2,
+      "signature": "5c17cc2431f3f62c0449843a364fedc043f4742c11eea5ee340f47fedda03b3a",
+      "plate_xy": [
+        0.04993200677868005,
+        -0.0164344044764176
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0003",
+      "role": "evaluation",
+      "simulator_seed": 6292029,
+      "index": 3,
+      "signature": "1750f9c9ed0903e38707e3fff078b976489732737a8861aa95bd69ca4a8b8f74",
+      "plate_xy": [
+        0.05640289893990416,
+        -0.008884571095011656
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0004",
+      "role": "evaluation",
+      "simulator_seed": 6292030,
+      "index": 4,
+      "signature": "84f2bed7565362c2dad977af4c307877148d5abeca82c0fa81ccd360cd1fa262",
+      "plate_xy": [
+        0.06011777286739664,
+        -0.021089478894775682
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0005",
+      "role": "evaluation",
+      "simulator_seed": 6292031,
+      "index": 5,
+      "signature": "bf5a4f0543d360e0afbbce2a66482e714c76678c3f7e637925074213ceb77c6f",
+      "plate_xy": [
+        0.04398410703570485,
+        -0.014241000157234156
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0006",
+      "role": "evaluation",
+      "simulator_seed": 6292032,
+      "index": 6,
+      "signature": "3e66019e724817ad0ea54bbdef49818889042cc6490b3e08a92af24eb521ef32",
+      "plate_xy": [
+        0.04974079807707941,
+        -0.0286888390751231
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0007",
+      "role": "evaluation",
+      "simulator_seed": 6292033,
+      "index": 7,
+      "signature": "18ccf2b86e6d6182be5dd59c406f5ddb2a35d9082984a4cc4cebb3f600295ff5",
+      "plate_xy": [
+        0.049787789381087924,
+        -0.023890428325295893
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0008",
+      "role": "evaluation",
+      "simulator_seed": 6292034,
+      "index": 8,
+      "signature": "6a8ca7b56660dfa2422f94021826791e3d56451f2941d31d01f9bfc7c92bb71a",
+      "plate_xy": [
+        0.040160420769824165,
+        -0.011066780323102671
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0009",
+      "role": "evaluation",
+      "simulator_seed": 6292035,
+      "index": 9,
+      "signature": "2df93c591ad5f860b47adbc2d80754dd6e23811e67ed72e9f47d2b2229f929fd",
+      "plate_xy": [
+        0.039908976726965445,
+        -0.034987534640295526
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0010",
+      "role": "evaluation",
+      "simulator_seed": 6292036,
+      "index": 10,
+      "signature": "37de5b77499060ed5197ccf5f80f449507d1a9cb4613d6877eaf57e3a8ce5b14",
+      "plate_xy": [
+        0.06194049300973619,
+        -0.03410350732144458
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0011",
+      "role": "evaluation",
+      "simulator_seed": 6292037,
+      "index": 11,
+      "signature": "605e6ac6ddef59319916619131e7bb70f23935bd4e67c396bbe0770d3b3ca5b8",
+      "plate_xy": [
+        0.03928835034902187,
+        -0.006817159538220655
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0012",
+      "role": "evaluation",
+      "simulator_seed": 6292038,
+      "index": 12,
+      "signature": "826962eab2a8f2ee130194d7a4b142a0b3dcce556ebbb125344338f11afb20ad",
+      "plate_xy": [
+        0.053837249427245104,
+        -0.026587791250961182
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0013",
+      "role": "evaluation",
+      "simulator_seed": 6292039,
+      "index": 13,
+      "signature": "3e006502e626b0bfe11eeebf6000a9e8c9060ea5f4a6fe2b88d4bb38e43f177a",
+      "plate_xy": [
+        0.04332810331033142,
+        -0.033330794920060365
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0014",
+      "role": "evaluation",
+      "simulator_seed": 6292040,
+      "index": 14,
+      "signature": "bc89f1a091f569b0a7815dd76f794e9a1f787f8b0ac1a44d9f98956d9d06c225",
+      "plate_xy": [
+        0.05289399279048117,
+        -0.007510896393576457
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0015",
+      "role": "evaluation",
+      "simulator_seed": 6292041,
+      "index": 15,
+      "signature": "249f2a8f2590e22e29c867936888cd16dd2de6970e54b24ff3f4e4e03d539e70",
+      "plate_xy": [
+        0.04041489331392725,
+        -0.0253735912847935
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0016",
+      "role": "evaluation",
+      "simulator_seed": 6292042,
+      "index": 16,
+      "signature": "1acd45c212317a8fb2e265d4494123ef6d635ab70316234e87a449b48d1a4caf",
+      "plate_xy": [
+        0.047869457472444574,
+        -0.033497800161938374
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0017",
+      "role": "evaluation",
+      "simulator_seed": 6292043,
+      "index": 17,
+      "signature": "7a36f25e01e4d8908bb0865c1f784a8db29ce6ef6d6cd9cbe25fb29cb741ef39",
+      "plate_xy": [
+        0.05443192479043599,
+        -0.02682823121585726
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0018",
+      "role": "evaluation",
+      "simulator_seed": 6292044,
+      "index": 18,
+      "signature": "fd2d7a5be0183f935bc7c20f57241b2132cf19e8b4c2028f016ce040d0201e5b",
+      "plate_xy": [
+        0.05459080068346722,
+        -0.026503183431303104
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0019",
+      "role": "evaluation",
+      "simulator_seed": 6292045,
+      "index": 19,
+      "signature": "2b97865a91818b197b6658fd489743eef06d32262a79d85d5dbb236510227a10",
+      "plate_xy": [
+        0.04613361257758557,
+        -0.015593177003674713
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0020",
+      "role": "evaluation",
+      "simulator_seed": 6292046,
+      "index": 20,
+      "signature": "77e6a48e9ceaf95e6192a4754ac1b8c87d8760556a53cb7b12ca11937fd6ac19",
+      "plate_xy": [
+        0.037175495675888647,
+        -0.017283081027230536
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0021",
+      "role": "evaluation",
+      "simulator_seed": 6292047,
+      "index": 21,
+      "signature": "3ffba57b72fd9bb58c1cc44b4a240243cee62e1a254ce6ae6cae2951970f825c",
+      "plate_xy": [
+        0.0632011894565808,
+        -0.008593555819040265
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0022",
+      "role": "evaluation",
+      "simulator_seed": 6292048,
+      "index": 22,
+      "signature": "c5badc0d081db590611a061358e7aefbf3deb2d9f9235adf4efd46da9455502a",
+      "plate_xy": [
+        0.06016202423882425,
+        -0.016481842349187592
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0023",
+      "role": "evaluation",
+      "simulator_seed": 6292049,
+      "index": 23,
+      "signature": "211c676158ce43300a91c656ed9afa7a22d9a219e07115a5858e95c794ee501a",
+      "plate_xy": [
+        0.05807412448506354,
+        -0.02827364587966702
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0024",
+      "role": "evaluation",
+      "simulator_seed": 6292050,
+      "index": 24,
+      "signature": "ae564bde97396846ea1a715f0bcdb02ee16028f61b03ad3b17b3d8012d50c4d7",
+      "plate_xy": [
+        0.06098639242318894,
+        -0.028280678490569023
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0025",
+      "role": "evaluation",
+      "simulator_seed": 6292051,
+      "index": 25,
+      "signature": "c16c4d7bfe98471b2a7429ae6d13564724b67a6a5ba50e1d57dc6e00566627db",
+      "plate_xy": [
+        0.06352331485082187,
+        -0.022644034971955395
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0026",
+      "role": "evaluation",
+      "simulator_seed": 6292052,
+      "index": 26,
+      "signature": "9759ac12bde4d152af9ae2cace1fec06288cc1ec96501d3ae9ab84f27863fb56",
+      "plate_xy": [
+        0.05735541676455891,
+        -0.02850607886563628
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0027",
+      "role": "evaluation",
+      "simulator_seed": 6292053,
+      "index": 27,
+      "signature": "f59ad33b583b94b0b99adec129ee10d045fcc88279b59440ced84b890639d161",
+      "plate_xy": [
+        0.04043694144927701,
+        -0.025896373644762737
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0028",
+      "role": "evaluation",
+      "simulator_seed": 6292054,
+      "index": 28,
+      "signature": "a0aa3c4f35bbdcdf6e38e0c3b1c35c81ced4877d3771d1a2668c93486459f826",
+      "plate_xy": [
+        0.04998632035189556,
+        -0.030057214262172546
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0029",
+      "role": "evaluation",
+      "simulator_seed": 6292055,
+      "index": 29,
+      "signature": "59d33b2e60ae896d659ad168e5c0af1f9d4a130807c80e4ad17b5990d6d6363c",
+      "plate_xy": [
+        0.04642718491491678,
+        -0.015818926145031536
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0030",
+      "role": "evaluation",
+      "simulator_seed": 6292056,
+      "index": 30,
+      "signature": "8c09b25b4c8010cf717f025a8122ff93ef8ef7087ce79bc38dc60f425335f87d",
+      "plate_xy": [
+        0.06119260162384963,
+        -0.005945924432543078
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0031",
+      "role": "evaluation",
+      "simulator_seed": 6292057,
+      "index": 31,
+      "signature": "abb6bd5e153e8df31cec4b3d5f664313ccffa30ba48f78f74cc0e99fe50ac4be",
+      "plate_xy": [
+        0.05744857663627928,
+        -0.022220371802251535
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0032",
+      "role": "evaluation",
+      "simulator_seed": 6292058,
+      "index": 32,
+      "signature": "4e093642283f90faa0f0ecb04da4d67b234cc8d5386b7511a168d576df65b189",
+      "plate_xy": [
+        0.05723068089056528,
+        -0.013428465003187336
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0033",
+      "role": "evaluation",
+      "simulator_seed": 6292059,
+      "index": 33,
+      "signature": "3d98704791eb12fa2f1488bb816472d68a371b700d08cd953cc44fc0cdd06bef",
+      "plate_xy": [
+        0.06439464504378883,
+        -0.013664317795518265
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0034",
+      "role": "evaluation",
+      "simulator_seed": 6292060,
+      "index": 34,
+      "signature": "ce3c508af2aeeacc401229fcd76cafa57044253c6b6ff86d023219bc9edd9b47",
+      "plate_xy": [
+        0.053120777149328176,
+        -0.032993615276525556
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0035",
+      "role": "evaluation",
+      "simulator_seed": 6292061,
+      "index": 35,
+      "signature": "c0afd0424632d81d0ce7fbd1b7a6cb6fbd79c1dd8bf69c49d8938ef00f3340b5",
+      "plate_xy": [
+        0.03522933457387421,
+        -0.01876136717547798
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0036",
+      "role": "evaluation",
+      "simulator_seed": 6292062,
+      "index": 36,
+      "signature": "00bf66019bab38cd5876e0795074e6ce2a4a96380ed92d5a8b2536efc3615511",
+      "plate_xy": [
+        0.06209408656009938,
+        -0.010234225113814957
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0037",
+      "role": "evaluation",
+      "simulator_seed": 6292063,
+      "index": 37,
+      "signature": "3576c2d1e57186f44091d3ddaca02b6cd5597a08fa4a39d511410ef75d0b9641",
+      "plate_xy": [
+        0.05731264889566275,
+        -0.030599697330223302
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0038",
+      "role": "evaluation",
+      "simulator_seed": 6292064,
+      "index": 38,
+      "signature": "94605b8363f41c482256f726911180834ba9550eb75e2ed8ffcc4c6e0d4a9f6e",
+      "plate_xy": [
+        0.04002839050070021,
+        -0.027015358619407466
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0039",
+      "role": "evaluation",
+      "simulator_seed": 6292065,
+      "index": 39,
+      "signature": "810fb93373e64a9207dd710c9e0526519ef369e656546afb980e7ad9bbfc656a",
+      "plate_xy": [
+        0.049829970418138705,
+        -0.0310846428834621
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0040",
+      "role": "evaluation",
+      "simulator_seed": 6292066,
+      "index": 40,
+      "signature": "3c6d5a488d7554cb41fbb0b07477b8f1efab41601fef6cff72475022ba2c6550",
+      "plate_xy": [
+        0.0499685677460211,
+        -0.007808789554547631
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0041",
+      "role": "evaluation",
+      "simulator_seed": 6292067,
+      "index": 41,
+      "signature": "41c6ae0b398e88150ee8b82de995a01940f80400d5cded8f56111fcc0af9b663",
+      "plate_xy": [
+        0.06328383287672174,
+        -0.006301726306598835
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0042",
+      "role": "evaluation",
+      "simulator_seed": 6292068,
+      "index": 42,
+      "signature": "66b7fddad7cf79a953a94303627e784e59f0a59bd92807ff9a17f0f5f8cf68b3",
+      "plate_xy": [
+        0.05730619708908902,
+        -0.01928315999384981
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0043",
+      "role": "evaluation",
+      "simulator_seed": 6292069,
+      "index": 43,
+      "signature": "0e9ae1f8f3de32a15dabc9f8e2ecf74deb4ac678c553417601c38fcb174357fb",
+      "plate_xy": [
+        0.05029397090313896,
+        -0.02653760749651794
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0044",
+      "role": "evaluation",
+      "simulator_seed": 6292070,
+      "index": 44,
+      "signature": "7728235e88c55213c49556d850404f0c3781556fda537eab7ae09487991f2fe2",
+      "plate_xy": [
+        0.05798635919373948,
+        -0.03337626361467359
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0045",
+      "role": "evaluation",
+      "simulator_seed": 6292071,
+      "index": 45,
+      "signature": "fc7d7ef5b23fef07c4471dc1c8d1b05746668b32eeab5f1d7c6df58df7fa3979",
+      "plate_xy": [
+        0.04651221183548808,
+        -0.016850317007686133
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0046",
+      "role": "evaluation",
+      "simulator_seed": 6292072,
+      "index": 46,
+      "signature": "9ec53a46619b597167245dd7e4660597e8c64cf11c9dbe6c1d16cb899e294c89",
+      "plate_xy": [
+        0.06230983998324374,
+        -0.026269495034329064
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0047",
+      "role": "evaluation",
+      "simulator_seed": 6292073,
+      "index": 47,
+      "signature": "fa5ca799a5bc1c87c5bf1a3671969f210272277a5826f0404ab78493aea9f073",
+      "plate_xy": [
+        0.058011947059971834,
+        -0.024093068089404222
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0048",
+      "role": "evaluation",
+      "simulator_seed": 6292074,
+      "index": 48,
+      "signature": "091a764b0e09e8f1581ec9c4c3286231e67db4381eecdc628f12024cd0ecd86c",
+      "plate_xy": [
+        0.05848628959606219,
+        -0.031719652700218426
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    },
+    {
+      "id": "evaluation_0049",
+      "role": "evaluation",
+      "simulator_seed": 6292075,
+      "index": 49,
+      "signature": "faf32b8beb8b9ba292a5d0442dea9a0f6ddfd6247e0350f8b7c4291daf251c8a",
+      "plate_xy": [
+        0.05815335287788426,
+        -0.027514852299938955
+      ],
+      "initial_canonical_state": [
+        -0.214681476354599,
+        -0.0033622179180383682,
+        1.1600232124328613,
+        3.160278797149658,
+        -0.02000436559319496,
+        -0.1020246222615242,
+        0.03999999910593033,
+        -0.03999999910593033
+      ],
+      "validation": "static_native_reset_valid",
+      "physics_steps": 0
+    }
+  ],
+  "rejections": [],
+  "physics_steps_used_for_validation": 0,
+  "distribution": "Native LIBERO BDDL sampler; plate x=[.04,.06], y=[-.03,-.01]; other objects/fixtures sampled natively",
+  "note": "Distinct narrow in-distribution initial states, not broad OOD generalization; no reuse of the old two scenes"
+}

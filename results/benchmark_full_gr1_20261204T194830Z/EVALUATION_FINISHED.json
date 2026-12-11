@@ -1,0 +1,8 @@
+{
+  "requested_checkpoints": 60,
+  "recorded_checkpoints": 60,
+  "actual_evaluation_rollouts": 2000,
+  "adaptation_rollouts": 128,
+  "development_rollouts": 0,
+  "evaluation_used_for_learning": false
+}

@@ -1,0 +1,70 @@
+{
+  "input_episode_id": "f39edc067e5d41ac9caadea7ac49f4cd",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "insufficient_plate_contact",
+    "contact_fraction": 0.0,
+    "plate_contact_fraction": 0.0,
+    "contact_rate": 0.0,
+    "mean_eef_plate_gap_m": 0.2036696295500234,
+    "mean_near_surface_gap_m": 0.15016308980245846,
+    "mean_near_plate_height_m": 0.19536259321809826,
+    "mean_closest_surface_vector_m": [
+      0.0015290882165504012,
+      -0.018630863437110207,
+      -0.1810484340087718
+    ],
+    "mean_remaining_goal_vector_xy": [
+      -0.10308061460593125,
+      0.22856694561597946
+    ],
+    "direction_alignment": -0.12975748752275862,
+    "response_gain": null,
+    "mean_goal_error_m": 0.25073584054888254,
+    "mean_plate_displacement_m": 0.06750016585746726,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        -0.41111240571064284,
+        0.9115846586416467
+      ],
+      "measured_contact_gap_vector_m": [
+        0.0015290882165504012,
+        -0.018630863437110207,
+        -0.1810484340087718
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.0,
+          "near_surface_gap_m": 0.15016308980245846
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": -0.12975748752275862
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": null
+        },
+        "causally_verified": false
+      }
+    ]
+  },
+  "feedback_mode": "none",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations"
+}

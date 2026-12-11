@@ -1,0 +1,70 @@
+{
+  "input_episode_id": "59c1a07e940341db870d9ca8dc7eace7",
+  "diagnostic": {
+    "status": "diagnosed",
+    "classification": "heuristic_candidates_not_causal_proof",
+    "evaluated_episodes": 1,
+    "failed_episodes": 1,
+    "dominant_hypothesis": "insufficient_plate_contact",
+    "contact_fraction": 0.0,
+    "plate_contact_fraction": 0.0,
+    "contact_rate": 0.0,
+    "mean_eef_plate_gap_m": 0.27635378193916,
+    "mean_near_surface_gap_m": 0.20290623586995624,
+    "mean_near_plate_height_m": 0.20596502408191217,
+    "mean_closest_surface_vector_m": [
+      0.06181490733626121,
+      0.06356121162213914,
+      -0.18238940617695568
+    ],
+    "mean_remaining_goal_vector_xy": [
+      -0.09123442633193368,
+      0.23885668660445067
+    ],
+    "direction_alignment": null,
+    "response_gain": null,
+    "mean_goal_error_m": 0.2556877730431665,
+    "mean_plate_displacement_m": 0.06750016585746726,
+    "feedback_request": {
+      "source_query": "successful contact-rich A segments aligned with remaining goal direction",
+      "desired_push_direction_xy": [
+        -0.35681966816821953,
+        0.9341732839298722
+      ],
+      "measured_contact_gap_vector_m": [
+        0.06181490733626121,
+        0.06356121162213914,
+        -0.18238940617695568
+      ],
+      "max_contact_position_correction_m": 0.02,
+      "max_height_correction_m": 0.01,
+      "require_recomputed_full_action_chunks": true,
+      "target_trace_action_supervision_allowed": false
+    },
+    "hypotheses": [
+      {
+        "name": "contact_geometry",
+        "evidence": {
+          "contact_fraction": 0.0,
+          "near_surface_gap_m": 0.20290623586995624
+        }
+      },
+      {
+        "name": "push_direction",
+        "evidence": {
+          "alignment": null
+        }
+      },
+      {
+        "name": "contact_dynamics_or_action_scale",
+        "evidence": {
+          "response_gain": null
+        },
+        "causally_verified": false
+      }
+    ]
+  },
+  "feedback_mode": "none",
+  "target_actions_used_as_labels": false,
+  "source_pool": "same50 successful Panda demonstrations"
+}

@@ -1,0 +1,189 @@
+{
+  "files": [
+    {
+      "path": "EVALUATION_FINISHED.json",
+      "bytes": 198,
+      "sha256": "b5ca84f9817fc5653a9b2c0036eabacac463a24e45ffed44e8d79f02fe7a2a2e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5426,
+      "sha256": "9a12c2844d67349f0236f4b31735588707b25203366479d45e24ec6ebd9e9f34"
+    },
+    {
+      "path": "TRAINING_COMPLETE.json",
+      "bytes": 151,
+      "sha256": "5f5897022f4529bf7790fcf34fe1221a11f81a676876fe21d7b02ddf45e121e1"
+    },
+    {
+      "path": "config.json",
+      "bytes": 840,
+      "sha256": "dae9a9f59c452c645b600a2e89ce70ae270c2a4bec96cc8b57296466c9bd60ee"
+    },
+    {
+      "path": "error_cost_data.png",
+      "bytes": 150806,
+      "sha256": "5839ee42e5cc49b8f220879cb5caffd9c9afb126667b1bcfd38e031da2a93ec2"
+    },
+    {
+      "path": "interaction_counts.json",
+      "bytes": 108,
+      "sha256": "7cb336cf5550f4957846f6ae3740a20940c325f54aa6943adbba3c3d4245ff11"
+    },
+    {
+      "path": "method_status.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 8885,
+      "sha256": "49d49cba6de5fd7ffdd956763ca9ae56edf0ce913791efbc8c8886c55400aa28"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 28412,
+      "sha256": "283fa0032392562b62ed42cefb546f0929ccb0d011af4f931db6aba44af692ed"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 8103,
+      "sha256": "0b82adece0bb8bcd266bb4f3f8d32661cb069ea27631a13721192159999a578c"
+    },
+    {
+      "path": "provenance/seed_0/cei_inspired/feedback_01.json",
+      "bytes": 2087,
+      "sha256": "1a729e4ee72acd92c4ec9fd3943c9af95f85206e8f5e7e37b569a73befb4d95d"
+    },
+    {
+      "path": "provenance/seed_0/fert_inspired/feedback_01.json",
+      "bytes": 11966,
+      "sha256": "cb682bc200b3fe959e2c4ca5e11f40002ee04925e54698f4f5cfab052d24f687"
+    },
+    {
+      "path": "provenance/seed_0/fixed_source_train/feedback_01.json",
+      "bytes": 2088,
+      "sha256": "a0b73be5281968553330bfeb6729cae6348fc5663d87b5da1ee03947f785163f"
+    },
+    {
+      "path": "provenance/seed_0/our_full/feedback_01.json",
+      "bytes": 8025,
+      "sha256": "cdae93a6c61c32244640667eae05ae61f3ff8f1b94b48faefca05d6ff185e1d6"
+    },
+    {
+      "path": "provenance/seed_0/random_lora/feedback_01.json",
+      "bytes": 2084,
+      "sha256": "9d7fc0ac154a42da55f7b54ec58759c6895aafe0823500be5149c4d0c48d6d93"
+    },
+    {
+      "path": "provenance/seed_0/retarget_only/feedback_01.json",
+      "bytes": 2518,
+      "sha256": "040f91f559abee5ce43e2aa7a96f531619ba702cb16f69bb91c48f5c66e55248"
+    },
+    {
+      "path": "provenance/seed_0/selection_only/feedback_01.json",
+      "bytes": 7773,
+      "sha256": "25526fba601ae59291e3b91e17f6cc7652d8e85c4bb596c278882727b57bb5a9"
+    },
+    {
+      "path": "provenance/seed_0/strap_style/feedback_01.json",
+      "bytes": 11914,
+      "sha256": "8e3cd21d359caf369d17876e5940236b71ecfc680f3dd618c718166b1875f3f4"
+    },
+    {
+      "path": "rollouts.jsonl",
+      "bytes": 14322,
+      "sha256": "8df5111fd1426fedffeb67329424e9d3703206c30339a25ffa299633829dd5d6"
+    },
+    {
+      "path": "source_pool.json",
+      "bytes": 60318,
+      "sha256": "d359f4bbb0801b53e374ea49416d2fc9b4909675d2b7847cfbb97b2bf43714da"
+    },
+    {
+      "path": "states/adaptation.json",
+      "bytes": 1015,
+      "sha256": "04710dd3fb449b500ba0a05be4d4b3538b3a79b7697f0fe8730d7458a171d48e"
+    },
+    {
+      "path": "states/development.json",
+      "bytes": 365,
+      "sha256": "a0db8f7e90a7a37916d4cc1c7c6d2a094324b94ee43fcd57299d55e80c8e02c1"
+    },
+    {
+      "path": "states/evaluation.json",
+      "bytes": 1664,
+      "sha256": "c9252004a21c63e3df92716c468697f300a7843b347781fe53c4a970d4bcaff8"
+    },
+    {
+      "path": "states/manifest.json",
+      "bytes": 719,
+      "sha256": "a4aad5c5df40b73b79afa104ee1e7f030fe41dfbe12f819ec59f4903443027d9"
+    },
+    {
+      "path": "status.json",
+      "bytes": 259,
+      "sha256": "b02c3fc88e091bd8dac23ffcf44304d74974738cac6212251f1ae24f06ba80e3"
+    },
+    {
+      "path": "success_vs_rollouts.pdf",
+      "bytes": 24706,
+      "sha256": "44ea49c7c9b062d93a7f252d90346ee95178472a01616a33a3afcd556518bcf5"
+    },
+    {
+      "path": "success_vs_rollouts.png",
+      "bytes": 100094,
+      "sha256": "723f86a7d2312f77de8fd4b583e25c181ae63052ba90de9416cc5d72c9cd35ae"
+    },
+    {
+      "path": "videos/b_feasible_lora_seed0_K1_episode_0000.mp4",
+      "bytes": 202551,
+      "sha256": "a466e97f9b332d7269e6ab9418666a84584ff1bc9ed07440b637915592772265"
+    },
+    {
+      "path": "videos/cei_inspired_seed0_K1_episode_0000.mp4",
+      "bytes": 202777,
+      "sha256": "66c4c4dc093e42fe6202594da23ad8f7969c6ee63a07a4ac2ad67fa8880fee98"
+    },
+    {
+      "path": "videos/fert_inspired_seed0_K1_episode_0000.mp4",
+      "bytes": 202762,
+      "sha256": "f8dc1f6ac2872b497c7373db545e617a6effe74130dca54d07a066f3ef7eab20"
+    },
+    {
+      "path": "videos/fixed_source_train_seed0_K1_episode_0000.mp4",
+      "bytes": 203781,
+      "sha256": "723114bde19dbd090fbd7ba9e4caf7981e4516c4e7dbafbb608bb26fd7237adf"
+    },
+    {
+      "path": "videos/our_full_seed0_K1_episode_0000.mp4",
+      "bytes": 202366,
+      "sha256": "5b57897838c20bffea4873dfdf142ea8d4a4bde49cfa3a750b304d3437cc4cb0"
+    },
+    {
+      "path": "videos/pretrained_seed0_K1_episode_0000.mp4",
+      "bytes": 202649,
+      "sha256": "439b7ab9ffc5f8f643eeebdc734a5e63fc901971fbb140de247dcd2534cb5460"
+    },
+    {
+      "path": "videos/random_lora_seed0_K1_episode_0000.mp4",
+      "bytes": 202731,
+      "sha256": "70e12029686a75a06cff8260a501a6cd08a9b5e9d2caa59ed1beed4dbdeeb7e1"
+    },
+    {
+      "path": "videos/retarget_only_seed0_K1_episode_0000.mp4",
+      "bytes": 202478,
+      "sha256": "0cbb79ba1905a787fc991b7191afcf860e193fd356a486ccdc73edf235330393"
+    },
+    {
+      "path": "videos/selection_only_seed0_K1_episode_0000.mp4",
+      "bytes": 203781,
+      "sha256": "723114bde19dbd090fbd7ba9e4caf7981e4516c4e7dbafbb608bb26fd7237adf"
+    },
+    {
+      "path": "videos/strap_style_seed0_K1_episode_0000.mp4",
+      "bytes": 203152,
+      "sha256": "bf93cca590402f9a763ba405c87d4b4c284d59521024730d2dcb8bb391953cb9"
+    }
+  ]
+}

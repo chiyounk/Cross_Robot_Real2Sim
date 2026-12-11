@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "adaptation": 16,
+    "evaluation": 50,
+    "development": 0
+  },
+  "all_full_states_disjoint": true,
+  "all_plate_positions_distinct": true,
+  "camera_sha256": "847ebb6d094239316e7b23c0880fcba007135973211d2ee6e6c00fa4a1f563bf",
+  "files": {
+    "adaptation.json": "5daa6316731e0b1f2df14a4107784a22c35c50407c15b317cdfe87597dadd17f",
+    "adaptation.npz": "541ff997891b303eaf5f529ec8880714fe0d8d1ac4be48bc98ce6fbe9a098e10",
+    "development.json": "a0db8f7e90a7a37916d4cc1c7c6d2a094324b94ee43fcd57299d55e80c8e02c1",
+    "evaluation.json": "c29daae6137c26be800f86593fc982039a61ff6455ad1584880b16169bf70a44",
+    "evaluation.npz": "8a6fe9f122d4741e283f4ec462a265dd298b9f570833b536b4c435cdf0869810"
+  }
+}
